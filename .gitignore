@@ -1,0 +1,8 @@
+ipc_system
+message_passing
+message_queue
+performance
+process
+shared_memory
+synchronization
+*.o
